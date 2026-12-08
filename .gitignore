@@ -1,0 +1,38 @@
+# Secrets and local configuration
+.env
+.env.*
+*.key
+*.pem
+*.p12
+
+# Meeting recordings (do not publish)
+*.mp3
+*.wav
+*.m4a
+*.aac
+*.mp4
+
+# Editors and operating systems
+.idea/
+.vscode/
+.vs/
+.DS_Store
+Thumbs.db
+Desktop.ini
+~$*
+
+# Build and dependency outputs
+node_modules/
+__pycache__/
+*.py[cod]
+build/
+dist/
+out/
+bin/
+obj/
+
+# Temporary files
+*.tmp
+*.temp
+*.log
+

@@ -1,0 +1,38 @@
+name: Validate Result PR
+
+on:
+  pull_request:
+    branches:
+      - master
+
+permissions:
+  contents: read
+
+jobs:
+  validate-result-meeting-record:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - name: Collect changed files
+        run: |
+          git diff --name-status \
+            "${{ github.event.pull_request.base.sha }}" \
+            "${{ github.event.pull_request.head.sha }}" \
+            > changed-files.txt
+          cat changed-files.txt
+
+      - name: Require a meeting record for Result changes
+        shell: bash
+        run: |
+          if awk '$NF ~ /^01_Result\//' changed-files.txt | grep -q .; then
+            if ! awk '$1 ~ /^[AMR]/ && $NF ~ /^03_Meeting_Minutes\/[0-9]{3}_.+\.md$/' changed-files.txt | grep -q .; then
+              echo "01_Result 변경에는 새 회의록 또는 갱신된 회의록이 필요합니다."
+              echo "예: 03_Meeting_Minutes/001_YYYY-MM-DD_주제.md"
+              exit 1
+            fi
+          fi
+
