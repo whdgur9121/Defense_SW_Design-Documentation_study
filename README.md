@@ -72,9 +72,9 @@
 브랜치 이름 예시는 다음과 같습니다.
 
 ```text
-member/01-name/sfr-001
+member/01-name/SFR
 result/srs-integration
-result/adr-0001
+result/adr
 ```
 
 ## 스터디 규칙
