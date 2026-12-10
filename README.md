@@ -15,6 +15,7 @@
 
 | 번호 | 산출물 | 디렉터리 |
 |---:|---|---|
+| 00 | 비즈니스 요구사항 및 시나리오 | [`00_시나리오`](01_Result/00_시나리오/) |
 | 01 | SW 기능 요구사항 | [`01_SW_Functional_Requirements`](01_Result/01_SW_Functional_Requirements/) |
 | 02 | Context Diagram | [`02_Context_Diagram`](01_Result/02_Context_Diagram/) |
 | 03 | Use Case Diagram | [`03_UseCase_Diagram`](01_Result/03_UseCase_Diagram/) |
