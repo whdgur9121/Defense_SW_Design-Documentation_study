@@ -4,7 +4,6 @@
 
 | 번호 | 디렉터리 | 기본 식별자 |
 |---:|---|---|
-| 00 | `00_시나리오` | `BR-01`, `BS-01` |
 | 01 | `01_SW_Functional_Requirements` | `SFR-001` |
 | 02 | `02_Context_Diagram` | `CTX-001` |
 | 03 | `03_UseCase_Diagram` | `UC-001` |
