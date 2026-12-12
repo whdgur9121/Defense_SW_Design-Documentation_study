@@ -5,15 +5,10 @@
 | 번호 | 디렉터리 | 기본 식별자 |
 |---:|---|---|
 | 01 | `01_SW_Functional_Requirements` ||
-| 02 | `02_Context_Diagram` ||
-| 03 | `03_UseCase_Diagram` ||
-| 04 | `04_SRS` | `SRS` |
-| 05 | `05_Quality_Attribute_Scenarios` ||
-| 06 | `06_ADR` ||
-| 07 | `07_Sequence_Diagrams` ||
-| 08 | `08_Class_Diagrams` | |
-| 09 | `09_Design_Patterns` ||
-| 10 | `10_SDD` | `SDD` |
-| 11 | `11_Interface_Skeleton` ||
-| 12 | `12_LLM_Generated_Code` ||
+| 02 | `02_SRS` | `SRS` |
+| 03 | `03_Quality_Attribute_Scenarios` ||
+| 04 | `04_ADR` ||
+| 05 | `05_SDD` | `SDD` |
+| 06 | `06_Interface_Skeleton` ||
+| 07 | `07_LLM_Generated_Code` ||
 
