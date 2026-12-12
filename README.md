@@ -72,7 +72,7 @@
 │  │  └─ Design_Patterns/
 │  ├─ 06_Interface_Skeleton/
 │  └─ 07_LLM_Generated_Code/
-├─ 02_Members/           # 각 멤버가 Result와 동일한 7개 구조로 작업
+├─ 02_Members/           # 각 멤버가 Result와 같은 7개 구조로 작업
 │  ├─ 00_Template/
 │  └─ NN_이름/
 ├─ 03_Meeting_Minutes/   # Result 반영 근거가 되는 회의록
