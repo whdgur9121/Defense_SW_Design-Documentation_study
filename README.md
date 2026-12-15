@@ -91,9 +91,8 @@
 브랜치 이름 예시는 다음과 같습니다.
 
 ```text
-member/01-name/SFR
-result/srs-integration
-result/adr
+name/SFR
+result/SFR
 ```
 
 ## 스터디 규칙
