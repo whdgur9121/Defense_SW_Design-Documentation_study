@@ -55,6 +55,7 @@
 │  ├─ README.md
 │  ├─ TRACEABILITY.md
 │  ├─ 01_SW_Functional_Requirements/
+   │  ├─ 01_SW_Functional_Requirements.PDF
 │  ├─ 02_SRS/
 │  │  ├─ README.md
 │  │  ├─ SRS.PDF                         # 작성 후 추가
