@@ -88,7 +88,7 @@
 │  ├─ 00_Template/
 │  └─ NN_이름/
 ├─ 03_Meeting_Minutes/   # Result 반영 근거가 되는 회의록
-└─ .github/              # PR 템플릿과 자동 검사
+└─ .github/              # PR 템플릿
 ```
 
 ## 협업 방식
