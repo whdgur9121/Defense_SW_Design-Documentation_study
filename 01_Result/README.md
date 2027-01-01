@@ -6,9 +6,8 @@
 |---:|---|---|
 | 01 | `01_SW_Functional_Requirements` ||
 | 02 | `02_SRS` | `SRS` |
-| 03 | `03_Quality_Attribute_Scenarios` ||
-| 04 | `04_ADR` ||
-| 05 | `05_SDD` | `SDD` |
-| 06 | `06_Interface_Skeleton` ||
-| 07 | `07_LLM_Generated_Code` ||
+| 03 | `03_ADR` ||
+| 04 | `04_SDD` | `SDD` |
+| 05 | `05_Interface_Skeleton` ||
+| 06 | `06_LLM_Generated_Code` ||
 

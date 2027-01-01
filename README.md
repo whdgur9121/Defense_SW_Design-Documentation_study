@@ -18,12 +18,11 @@
 |---:|---|---|
 | 00 | 비즈니스 요구사항 및 시나리오 | [`00_시나리오`](00_시나리오/) |
 | 01 | SW 기능 요구사항 | [`01_SW_Functional_Requirements`](01_Result/01_SW_Functional_Requirements/) |
-| 02 | SRS 및 Context/Use Case Diagram | [`02_SRS`](01_Result/02_SRS/) |
-| 03 | 품질속성 시나리오 | [`03_Quality_Attribute_Scenarios`](01_Result/03_Quality_Attribute_Scenarios/) |
-| 04 | ADR | [`04_ADR`](01_Result/04_ADR/) |
-| 05 | SDD, Sequence/Class Diagram 및 디자인 패턴 | [`05_SDD`](01_Result/05_SDD/) |
-| 06 | 클래스 껍데기 및 인터페이스 | [`06_Interface_Skeleton`](01_Result/06_Interface_Skeleton/) |
-| 07 | LLM 생성 코드 | [`07_LLM_Generated_Code`](01_Result/07_LLM_Generated_Code/) |
+| 02 | SRS, 유즈케이스 명세 및 Context/Use Case Diagram | [`02_SRS`](01_Result/02_SRS/) |
+| 03 | ADR | [`03_ADR`](01_Result/03_ADR/) |
+| 04 | SDD, Sequence/Class Diagram 및 디자인 패턴 | [`04_SDD`](01_Result/04_SDD/) |
+| 05 | 클래스 껍데기 및 인터페이스 | [`05_Interface_Skeleton`](01_Result/05_Interface_Skeleton/) |
+| 06 | LLM 생성 코드 | [`06_LLM_Generated_Code`](01_Result/06_LLM_Generated_Code/) |
 
 산출물 사이의 연결은 [`TRACEABILITY.md`](01_Result/TRACEABILITY.md)에 기록합니다.
 
@@ -39,10 +38,10 @@
 | 2&#8288;주&#8288;차 | 12/16&nbsp;수 | 추가 검토에서 누락과 중복을 확인하고 후보 문구 정리 | 2차 검토안 |
 | 2&#8288;주&#8288;차 | 12/18&nbsp;금 | 3차 검토에서 BR·BS 추적성, 요구사항 유형과 경계 확인 | 요구사항 33건, CSCI 경계 |
 | 3&#8288;주&#8288;차 | 12/22&nbsp;화 | 기능 요구사항 일부 수정, 외부 인터페이스와 액터 확정 | Context·Use Case 다이어그램 |
-| 3&#8288;주&#8288;차 | 12/26&nbsp;토 | 유즈케이스 명세 확정 일정 조정, SRS 작성 범위와 ADR용 품질속성 시나리오 논의 | 일정과 산출물 범위 합의 |
-| 4&#8288;주&#8288;차 | 12/29&nbsp;화 | 유즈케이스 명세 확정, 품질속성 시나리오 도출 및 검토 | 유즈케이스 명세서, 품질속성 시나리오 초안 |
-| 4&#8288;주&#8288;차 | 01/01&nbsp;금 | 품질속성 시나리오 보완·확정, 아키텍처·프레임워크 후보 비교, SRS 통합 및 SSR 수행 | 품질속성 시나리오 확정본, 후보 비교표, 통합 SRS, SSR 검토 기록 |
-| 5&#8288;주&#8288;차 | 01/05&nbsp;화 | 품질속성 시나리오 기반 아키텍처 대안 평가 및 ADR 초안 작성 | 아키텍처 대안별 평가 결과, ADR 초안 |
+| 3&#8288;주&#8288;차 | 12/26&nbsp;토 | 유즈케이스 명세 확정 일정 조정, SRS 작성 범위와 ADR 작성 방향 논의 | 일정과 산출물 범위 합의 |
+| 4&#8288;주&#8288;차 | 12/29&nbsp;화 | 유즈케이스 명세 확정 및 아키텍처 방향 논의 | 유즈케이스 명세서, 아키텍처 검토 방향 |
+| 4&#8288;주&#8288;차 | 01/01&nbsp;금 | 아키텍처·프레임워크 후보 비교, SRS 통합 및 SSR 수행 | 후보 비교표, 통합 SRS, SSR 검토 기록 |
+| 5&#8288;주&#8288;차 | 01/05&nbsp;화 | 아키텍처 대안 평가 및 ADR 초안 작성 | 아키텍처 대안별 평가 결과, ADR 초안 |
 | 5&#8288;주&#8288;차 | 01/08&nbsp;금 | 아키텍처·프레임워크 결정 및 ADR 검토·확정 | ADR, 설계 결정과 영향 |
 | 6&#8288;주&#8288;차 | 01/12&nbsp;화 | 기본설계 검토(PDR), CSC별 기능 할당, CSU 후보와 내·외부 인터페이스 검토 | 구조설계 SDD 초안 |
 | 6&#8288;주&#8288;차 | 01/15&nbsp;금 | CSU·시퀀스·클래스·패턴 검토, SDD 통합 및 상세설계 검토(CDR) | 통합 SDD, 시퀀스·클래스 다이어그램 |
@@ -51,8 +50,8 @@
 
 ### 회차별 검토 사항
 
-- **12/29**에는 유즈케이스 명세를 확정하고 ADR용 품질속성 시나리오를 검토합니다. **01/01**에는 시나리오를 확정하고 아키텍처·프레임워크 후보를 비교합니다. 통합 SRS의 누락 여부, 검증 방법, 추적성은 SSR에서 확인합니다.
-- **01/05**에는 품질속성 시나리오를 기준으로 아키텍처 대안을 평가하고 ADR 초안을 작성합니다. **01/08**에는 아키텍처와 프레임워크를 결정하고 선택 근거와 영향을 담은 ADR을 확정합니다.
+- **12/29**에는 유즈케이스 명세를 확정하고 아키텍처 방향을 논의합니다. **01/01**에는 아키텍처·프레임워크 후보를 비교합니다. 통합 SRS의 누락 여부, 검증 방법, 추적성은 SSR에서 확인합니다.
+- **01/05**에는 아키텍처 대안별 장단점을 평가하고 ADR 초안을 작성합니다. **01/08**에는 아키텍처와 프레임워크를 결정하고 선택 근거와 영향을 담은 ADR을 확정합니다.
 - **01/12** PDR에서 CSC별 기능 할당, CSU 후보와 내·외부 인터페이스를 검토합니다. **01/15** CDR에서 통합 SDD의 일관성과 구현 가능성, 패턴·STL·RAII 적용 근거를 확인합니다.
 
 ## 저장소 구조
@@ -64,29 +63,33 @@
 │  ├─ README.md
 │  ├─ TRACEABILITY.md
 │  ├─ 01_SW_Functional_Requirements/
-   │  ├─ 01_SW_Functional_Requirements.PDF
+│  │  ├─ README.md
+│  │  └─ 01_SW_Functional_Requirements.pdf
 │  ├─ 02_SRS/
 │  │  ├─ README.md
 │  │  ├─ SRS.PDF                         # 작성 후 추가
-│  │  └─ Diagrams/
-│  │     ├─ Context_Diagram.png          # 작성 후 추가
-│  │     └─ UseCase_Diagram.png          # 작성 후 추가
-│  ├─ 03_Quality_Attribute_Scenarios/
-│  ├─ 04_ADR/
-│  ├─ 05_SDD/
+│  │  ├─ Diagrams/
+│  │  │  ├─ 01.Context_Diagram.pdf
+│  │  │  └─ 02.UseCase_Diagram.pdf
+│  │  └─ UseCase/
+│  │     └─ 01. UseCase Description.pdf
+│  ├─ 03_ADR/
+│  ├─ 04_SDD/
 │  │  ├─ README.md
 │  │  ├─ SDD.PDF                         # 작성 후 추가
 │  │  ├─ Diagrams/
 │  │  │  ├─ Sequence/
 │  │  │  └─ Class/
 │  │  └─ Design_Patterns/
-│  ├─ 06_Interface_Skeleton/
-│  └─ 07_LLM_Generated_Code/
-├─ 02_Members/           # 각 멤버가 Result와 같은 7개 구조로 작업
+│  ├─ 05_Interface_Skeleton/
+│  └─ 06_LLM_Generated_Code/
+├─ 02_Members/           # 통합본과 같은 6개 산출물 폴더 사용
 │  ├─ 00_Template/
 │  └─ NN_이름/
 ├─ 03_Meeting_Minutes/   # Result 반영 근거가 되는 회의록
-└─ .github/              # PR 템플릿
+├─ .github/              # PR 템플릿
+├─ .gitignore
+└─ README.md
 ```
 
 ## 협업 방식

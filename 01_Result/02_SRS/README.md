@@ -1,16 +1,16 @@
 # 02. SRS
 
-SRR을 통해 확정한 Software Requirements Specification과 관련 다이어그램을 관리합니다.
+소프트웨어 요구사항 명세서(SRS), 관련 다이어그램과 유즈케이스 명세서를 관리합니다.
 
-## 예정 구조
+## 디렉터리 구조
 
 ```text
 02_SRS/
 ├─ README.md
-├─ SRS.PDF
-└─ Diagrams/
-   ├─ Context_Diagram.png
-   └─ UseCase_Diagram.png
+├─ SRS.PDF                         # 작성 후 추가
+├─ Diagrams/
+│  ├─ 01.Context_Diagram.pdf
+│  └─ 02.UseCase_Diagram.pdf
+└─ UseCase/
+   └─ 01. UseCase Description.pdf
 ```
-
-실제 PDF와 다이어그램은 작성이 완료된 후 추가합니다.
